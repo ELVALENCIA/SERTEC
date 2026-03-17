@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicio Técnico Express</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <style>
+    /* Estilos personalizados */
+    body { font-family: 'Arial', sans-serif; }
+    .btn-whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      text-align: center;
+      font-size: 30px;
+      line-height: 60px;
+      z-index: 1000;
+    }
+    .service-card:hover { transform: scale(1.05); transition: 0.3s; }
+    .testimonial { font-style: italic; }
+    iframe { border: 0; width: 100%; height: 300px; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-primary text-white text-center p-4">
+    <h1>Servicio Técnico Express</h1>
+    <p>Reparamos PC, celulares y electrodomésticos</p>
+    <a href="#contacto" class="btn btn-light mt-2">Cotizar ahora</a>
+  </header>
+
+  <!-- Servicios -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Nuestros Servicios</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-3">
+        <div class="card service-card p-3">
+          <h3>Reparación de PC</h3>
+          <p>Soluciones rápidas y confiables.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card service-card p-3">
+          <h3>Reparación de Celulares</h3>
+          <p>Pantallas, baterías y software.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card service-card p-3">
+          <h3>Electrodomésticos</h3>
+          <p>Mantenimiento y reparaciones en general.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Testimonios</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <div class="card p-3">
+            <p class="testimonial">"Repararon mi PC en menos de 24 horas. ¡Excelente servicio!"</p>
+            <p><strong>- Juan P.</strong></p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <div class="card p-3">
+            <p class="testimonial">"Muy profesionales y amables. Recomiendo 100%."</p>
+            <p><strong>- Carla M.</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contáctanos</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <form>
+            <div class="mb-3">
+              <label>Nombre</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label>Email</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label>Mensaje</label>
+              <textarea class="form-control" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+        <div class="col-md-6 mb-3">
+          <h5>Visítanos en Santiago, Chile</h5>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.5734030509713!2d-70.65062148479869!3d-33.43795018078119!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5805d3aab1d%3A0x1a2b3c4d5e6f7g8h!2sSantiago%2C%20Chile!5e0!3m2!1ses!2sus!4v1610000000000" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/56912345678" class="btn-whatsapp" target="_blank">💬</a>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3">
+    © 2026 Servicio Técnico Express - Santiago, Chile | Tel: +56 9 1234 5678
+  </footer>
+</body>
+</html>
